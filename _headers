@@ -1,0 +1,4 @@
+/*
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: frame-src https://www.youtube.com https://maps.google.com https://www.google.com;
+  Permissions-Policy: autoplay=*
